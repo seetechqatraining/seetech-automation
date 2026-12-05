@@ -218,15 +218,7 @@ public class ActionEngine extends BaseTest {
 		      int pollingEvery) throws Throwable {
 		    boolean flag = false;
 		    try {
-		      Wait<WebDriver> wait = new FluentWait<>(driver)
-		          .withTimeout(Duration.ofSeconds(withTimeout))
-		          .pollingEvery(Duration.ofSeconds(pollingEvery)).ignoring(WebDriverException.class);
 
-		      wait.until(new Function<WebDriver, WebElement>() {
-		        public WebElement apply(WebDriver driver) {
-		          return getWebElement(locator);
-		        }
-		      });
 		      flag = true;
 		    } catch (Exception e) {
 		      e.printStackTrace();

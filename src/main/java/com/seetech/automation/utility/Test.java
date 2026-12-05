@@ -18,7 +18,7 @@ public class Test {
 		
 		 FileReader reader=new FileReader(configFileName); 
 		 
-		 ArrayList<String> al = new ArrayList<>();
+		 ArrayList<String> al = new ArrayList<String>();
 		 LinkedList<String> ala=new LinkedList<String>(); 
 	      
 		    Properties p=new Properties();  
