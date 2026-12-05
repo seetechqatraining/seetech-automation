@@ -1,11 +1,15 @@
 package com.seetech.automation.pages;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.support.FindBy;
 
 import com.seetech.automation.actions.ActionEngine;
 
 public class ElementsPage extends ActionEngine{
 	private By elementsHeader =  By.xpath("//div[@class='main-header']");
+	
+	@FindBy(xpath = "//div[@class='main-header']")
+	private By elementsHeader1;
 	
 	public void verifyHeader() throws Throwable{
 		
